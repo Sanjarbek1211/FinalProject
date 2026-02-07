@@ -1,0 +1,38 @@
+2026-01-31 01:01:07,775-INFO-Preprocessing boshlandi
+2026-01-31 01:03:06,091-INFO-✅ Datasetlar yuklandi
+2026-01-31 01:06:18,666-ERROR-🔥 Model training xatosi!
+Traceback (most recent call last):
+  File "/var/folders/28/qwcdyk8x35d4grf02bxmzrf40000gp/T/ipykernel_31118/1758209828.py", line 8, in <module>
+    log_reg.fit(X_train, y_train)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/sanjarbekkakhramonov/Desktop/Python course/4-oy/Project3/myenv/lib/python3.13/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "/Users/sanjarbekkakhramonov/Desktop/Python course/4-oy/Project3/myenv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py", line 1191, in fit
+    X, y = validate_data(
+           ~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<5 lines>...
+        accept_large_sparse=solver not in ["liblinear", "sag", "saga"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/sanjarbekkakhramonov/Desktop/Python course/4-oy/Project3/myenv/lib/python3.13/site-packages/sklearn/utils/validation.py", line 2919, in validate_data
+    X, y = check_X_y(X, y, **check_params)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sanjarbekkakhramonov/Desktop/Python course/4-oy/Project3/myenv/lib/python3.13/site-packages/sklearn/utils/validation.py", line 1333, in check_X_y
+    check_consistent_length(X, y)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/sanjarbekkakhramonov/Desktop/Python course/4-oy/Project3/myenv/lib/python3.13/site-packages/sklearn/utils/validation.py", line 464, in check_consistent_length
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Found input variables with inconsistent numbers of samples: [57597, 230387]
+2026-01-31 01:10:20,783-INFO-Preprocessing boshlandi
+2026-01-31 01:10:21,030-INFO-✅ Datasetlar yuklandi
+2026-01-31 01:10:42,017-INFO-Model muvaffaqyatli train qilindi
+2026-01-31 13:06:22,584-INFO-Improvement qilingan datasetlar yuklandi
+2026-01-31 13:16:45,383-INFO-Improvement qilingan datasetlar yuklandi
+2026-01-31 13:58:18,289-INFO-Model tuning qilindi
+2026-01-31 14:02:11,941-ERROR-Saqlashda xatolik aniqlandi: name 'joblib' is not defined
+2026-01-31 14:03:11,583-INFO-Eng yaxshi model saqlandi.
